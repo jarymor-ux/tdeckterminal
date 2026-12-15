@@ -65,8 +65,8 @@
 #define COLOR_DIM               0x3186  // Dark gray
 #define COLOR_WHITE             0xFFFF  // White
 
-// ====== LoRa Radio Defaults (Meshtastic LongFast NA) ======
-#define LORA_FREQ               906.875 // MHz
+// ====== LoRa Radio Defaults (Meshtastic LongFast RU, receive only) ======
+#define LORA_FREQ               869.075 // MHz
 #define LORA_BW                 250.0   // kHz
 #define LORA_SF                 11      // Spreading factor
 #define LORA_CR                 5       // Coding rate (4/5)

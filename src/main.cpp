@@ -80,16 +80,8 @@ void bootSequence() {
     }
     delay(60);
 
-    term.print("Meshtastic ....... ");
-    delay(60);
-    term.printlnColored("[  OK  ]", COLOR_FG);
-
-    term.print("MeshCore ......... ");
-    delay(60);
-    term.printlnColored("[  OK  ]", COLOR_FG);
-
-    term.println();
-    term.printlnColored("All systems ready.", COLOR_FG);
+    term.printlnColored("Experimental CLI. Radio RX only.", COLOR_WARNING);
+    term.printlnColored("No encrypted mesh messaging.", COLOR_WARNING);
     term.println();
 
     // Login banner

@@ -73,15 +73,10 @@ uint32_t Radio::_nextPacketId() {
     return ++_packetCount;
 }
 
-bool Radio::send(const uint8_t* data, size_t len) {
-    if (!_initialized) return false;
-
-    int state = _radio->transmit((uint8_t*)data, len);
-
-    // Always restart receive after transmit
-    startReceive();
-
-    return (state == RADIOLIB_ERR_NONE);
+// The upstream CLI uses demonstration payloads without network encryption.
+// Block user messages, automatic replies and relay TX at their common boundary.
+bool Radio::send(const uint8_t*, size_t) {
+    return false;
 }
 
 bool Radio::sendMeshPacket(MeshPacket& packet) {
